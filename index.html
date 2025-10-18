@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Узнай погоду.ру</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="weatherInfo" class="weather-info hidden">
+            <div class="city-name" id="cityName"></div>
+            <div class="temperature" id="temperature"></div>
+            <div class="description" id="description"></div>
+            <div class="details">
+                <div>
+                    <strong>Влажность:</strong>
+                    <span id="humidity"></span>
+                </div>
+                <div>
+                    <strong>Ветер:</strong>
+                    <span id="wind"></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="errorMessage" class="error"></div>
+        
+        <div class="input-group">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Введите название города..."
+            >
+        </div>
+        <button id="weatherBtn">Узнать погоду</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
